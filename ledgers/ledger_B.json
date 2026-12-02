@@ -1,19 +1,19 @@
 {
   "strategy": "B. Monthly momentum",
-  "cash": -0.0,
+  "cash": 0.0,
   "holdings": {
-    "DBC": 946.95,
-    "EEM": 993.35,
-    "EWJ": 997.39,
-    "EWZ": 1031.75,
-    "IWD": 985.98,
-    "QQQ": 992.73,
-    "SLV": 816.43,
-    "XLE": 1015.33,
-    "XLK": 976.98,
-    "XLV": 982.77
+    "DBC": 983.89,
+    "EFA": 979.68,
+    "EWJ": 978.88,
+    "IWD": 981.17,
+    "IWM": 985.36,
+    "XLB": 977.57,
+    "XLE": 976.73,
+    "XLK": 992.96,
+    "XLP": 975.86,
+    "XLV": 966.91
   },
-  "costs": 5.0,
+  "costs": 8.94,
   "trades": [
     {
       "fill_date": "2026-11-09",
@@ -94,6 +94,118 @@
       "side": "BUY",
       "value": 999.5,
       "price": 677.9771
+    },
+    {
+      "fill_date": "2026-12-01",
+      "signal_date": "2026-11-30",
+      "ticker": "DBC",
+      "side": "BUY",
+      "value": 19.14,
+      "price": 127.53
+    },
+    {
+      "fill_date": "2026-12-01",
+      "signal_date": "2026-11-30",
+      "ticker": "EEM",
+      "side": "SELL",
+      "value": 1001.83,
+      "price": 210.6783
+    },
+    {
+      "fill_date": "2026-12-01",
+      "signal_date": "2026-11-30",
+      "ticker": "EFA",
+      "side": "BUY",
+      "value": 980.6,
+      "price": 307.9651
+    },
+    {
+      "fill_date": "2026-12-01",
+      "signal_date": "2026-11-30",
+      "ticker": "EWJ",
+      "side": "SELL",
+      "value": 29.22,
+      "price": 319.2946
+    },
+    {
+      "fill_date": "2026-12-01",
+      "signal_date": "2026-11-30",
+      "ticker": "EWZ",
+      "side": "SELL",
+      "value": 1021.36,
+      "price": 105.4962
+    },
+    {
+      "fill_date": "2026-12-01",
+      "signal_date": "2026-11-30",
+      "ticker": "IWD",
+      "side": "SELL",
+      "value": 6.23,
+      "price": 548.2387
+    },
+    {
+      "fill_date": "2026-12-01",
+      "signal_date": "2026-11-30",
+      "ticker": "IWM",
+      "side": "BUY",
+      "value": 980.6,
+      "price": 446.0228
+    },
+    {
+      "fill_date": "2026-12-01",
+      "signal_date": "2026-11-30",
+      "ticker": "QQQ",
+      "side": "SELL",
+      "value": 997.58,
+      "price": 1317.4328
+    },
+    {
+      "fill_date": "2026-12-01",
+      "signal_date": "2026-11-30",
+      "ticker": "SLV",
+      "side": "SELL",
+      "value": 827.59,
+      "price": 136.4204
+    },
+    {
+      "fill_date": "2026-12-01",
+      "signal_date": "2026-11-30",
+      "ticker": "XLB",
+      "side": "BUY",
+      "value": 980.6,
+      "price": 406.7762
+    },
+    {
+      "fill_date": "2026-12-01",
+      "signal_date": "2026-11-30",
+      "ticker": "XLE",
+      "side": "SELL",
+      "value": 53.01,
+      "price": 298.1617
+    },
+    {
+      "fill_date": "2026-12-01",
+      "signal_date": "2026-11-30",
+      "ticker": "XLK",
+      "side": "SELL",
+      "value": 6.23,
+      "price": 1529.9139
+    },
+    {
+      "fill_date": "2026-12-01",
+      "signal_date": "2026-11-30",
+      "ticker": "XLP",
+      "side": "BUY",
+      "value": 980.6,
+      "price": 415.2181
+    },
+    {
+      "fill_date": "2026-12-01",
+      "signal_date": "2026-11-30",
+      "ticker": "XLV",
+      "side": "SELL",
+      "value": 2.44,
+      "price": 666.812
     }
   ],
   "decisions": [
@@ -152,7 +264,63 @@
           "weight": 0.1
         }
       ]
+    },
+    {
+      "signal_date": "2026-11-30",
+      "note": "top 10: XLE +63.4%, DBC +51.8%, XLV +30.3%, IWD +28.4%, XLB +25.3%, XLP +20.5%, XLK +20.0%, EWJ +16.2%, IWM +14.6%, EFA +13.1%",
+      "ranking": [
+        {
+          "ticker": "XLE",
+          "score": 0.6341,
+          "weight": 0.1
+        },
+        {
+          "ticker": "DBC",
+          "score": 0.5178,
+          "weight": 0.1
+        },
+        {
+          "ticker": "XLV",
+          "score": 0.3029,
+          "weight": 0.1
+        },
+        {
+          "ticker": "IWD",
+          "score": 0.284,
+          "weight": 0.1
+        },
+        {
+          "ticker": "XLB",
+          "score": 0.2533,
+          "weight": 0.1
+        },
+        {
+          "ticker": "XLP",
+          "score": 0.2045,
+          "weight": 0.1
+        },
+        {
+          "ticker": "XLK",
+          "score": 0.2001,
+          "weight": 0.1
+        },
+        {
+          "ticker": "EWJ",
+          "score": 0.1617,
+          "weight": 0.1
+        },
+        {
+          "ticker": "IWM",
+          "score": 0.146,
+          "weight": 0.1
+        },
+        {
+          "ticker": "EFA",
+          "score": 0.1314,
+          "weight": 0.1
+        }
+      ]
     }
   ],
-  "equity_last": 9739.67
+  "equity_last": 9798.98
 }
