@@ -1,17 +1,17 @@
 {
   "strategy": "B. Monthly momentum",
-  "cash": 0.0,
+  "cash": -0.0,
   "holdings": {
-    "DBC": 983.89,
-    "EFA": 979.68,
-    "EWJ": 978.88,
-    "IWD": 981.17,
-    "IWM": 985.36,
-    "XLB": 977.57,
-    "XLE": 976.73,
-    "XLK": 992.96,
-    "XLP": 975.86,
-    "XLV": 966.91
+    "DBC": 993.11,
+    "EFA": 987.99,
+    "EWJ": 982.45,
+    "IWD": 986.15,
+    "IWM": 990.56,
+    "XLB": 974.94,
+    "XLE": 985.26,
+    "XLK": 984.15,
+    "XLP": 988.27,
+    "XLV": 983.24
   },
   "costs": 8.94,
   "trades": [
@@ -100,7 +100,7 @@
       "signal_date": "2026-11-30",
       "ticker": "DBC",
       "side": "BUY",
-      "value": 19.14,
+      "value": 19.16,
       "price": 127.53
     },
     {
@@ -116,15 +116,15 @@
       "signal_date": "2026-11-30",
       "ticker": "EFA",
       "side": "BUY",
-      "value": 980.6,
-      "price": 307.9651
+      "value": 980.62,
+      "price": 307.9803
     },
     {
       "fill_date": "2026-12-01",
       "signal_date": "2026-11-30",
       "ticker": "EWJ",
       "side": "SELL",
-      "value": 29.22,
+      "value": 29.2,
       "price": 319.2946
     },
     {
@@ -132,15 +132,15 @@
       "signal_date": "2026-11-30",
       "ticker": "EWZ",
       "side": "SELL",
-      "value": 1021.36,
-      "price": 105.4962
+      "value": 1021.52,
+      "price": 105.5122
     },
     {
       "fill_date": "2026-12-01",
       "signal_date": "2026-11-30",
       "ticker": "IWD",
       "side": "SELL",
-      "value": 6.23,
+      "value": 6.21,
       "price": 548.2387
     },
     {
@@ -148,7 +148,7 @@
       "signal_date": "2026-11-30",
       "ticker": "IWM",
       "side": "BUY",
-      "value": 980.6,
+      "value": 980.62,
       "price": 446.0228
     },
     {
@@ -156,8 +156,8 @@
       "signal_date": "2026-11-30",
       "ticker": "QQQ",
       "side": "SELL",
-      "value": 997.58,
-      "price": 1317.4328
+      "value": 997.6,
+      "price": 1317.4527
     },
     {
       "fill_date": "2026-12-01",
@@ -172,7 +172,7 @@
       "signal_date": "2026-11-30",
       "ticker": "XLB",
       "side": "BUY",
-      "value": 980.6,
+      "value": 980.62,
       "price": 406.7762
     },
     {
@@ -180,7 +180,7 @@
       "signal_date": "2026-11-30",
       "ticker": "XLE",
       "side": "SELL",
-      "value": 53.01,
+      "value": 52.99,
       "price": 298.1617
     },
     {
@@ -188,7 +188,7 @@
       "signal_date": "2026-11-30",
       "ticker": "XLK",
       "side": "SELL",
-      "value": 6.23,
+      "value": 6.21,
       "price": 1529.9139
     },
     {
@@ -196,7 +196,7 @@
       "signal_date": "2026-11-30",
       "ticker": "XLP",
       "side": "BUY",
-      "value": 980.6,
+      "value": 980.62,
       "price": 415.2181
     },
     {
@@ -204,7 +204,7 @@
       "signal_date": "2026-11-30",
       "ticker": "XLV",
       "side": "SELL",
-      "value": 2.44,
+      "value": 2.42,
       "price": 666.812
     }
   ],
@@ -322,5 +322,5 @@
       ]
     }
   ],
-  "equity_last": 9798.98
+  "equity_last": 9856.12
 }
