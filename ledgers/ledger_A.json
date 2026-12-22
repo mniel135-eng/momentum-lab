@@ -231,6 +231,11 @@
       "signal_date": "2026-12-11",
       "note": "RISK-OFF: SPY 705.29 <= 200d SMA 735.34 -> 100% cash",
       "ranking": []
+    },
+    {
+      "signal_date": "2026-12-18",
+      "note": "RISK-OFF: SPY 727.39 <= 200d SMA 735.88 -> 100% cash",
+      "ranking": []
     }
   ],
   "equity_last": 9493.54
