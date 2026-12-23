@@ -1,7 +1,7 @@
 # Momentum Lab — Report
 
-**Run:** 2026-12-22 03:37 UTC
-**Data through:** 2026-12-21  |  **First fill:** 2026-11-09  |  **Data fingerprint:** `1debe132eb37133e`
+**Run:** 2026-12-23 03:00 UTC
+**Data through:** 2026-12-21  |  **First fill:** 2026-11-09  |  **Data fingerprint:** `08f2a4fe59ace4ff`
 **Universe:** 30 ETFs (frozen)  |  **Costs:** 5bp/side, $0 commission, fills at next open
 
 ## VERDICT: TOO EARLY
