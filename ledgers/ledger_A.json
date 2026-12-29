@@ -1,8 +1,14 @@
 {
   "strategy": "A. Weekly trend",
-  "cash": 9493.54,
-  "holdings": {},
-  "costs": 15.74,
+  "cash": -0.0,
+  "holdings": {
+    "XLP": 1902.02,
+    "XLRE": 1899.02,
+    "XLU": 1890.39,
+    "XLV": 1895.35,
+    "XLY": 1901.45
+  },
+  "costs": 20.49,
   "trades": [
     {
       "fill_date": "2026-11-09",
@@ -147,6 +153,46 @@
       "side": "SELL",
       "value": 1858.09,
       "price": 644.6274
+    },
+    {
+      "fill_date": "2026-12-28",
+      "signal_date": "2026-12-24",
+      "ticker": "XLP",
+      "side": "BUY",
+      "value": 1897.76,
+      "price": 410.8344
+    },
+    {
+      "fill_date": "2026-12-28",
+      "signal_date": "2026-12-24",
+      "ticker": "XLRE",
+      "side": "BUY",
+      "value": 1897.76,
+      "price": 220.398
+    },
+    {
+      "fill_date": "2026-12-28",
+      "signal_date": "2026-12-24",
+      "ticker": "XLU",
+      "side": "BUY",
+      "value": 1897.76,
+      "price": 407.5672
+    },
+    {
+      "fill_date": "2026-12-28",
+      "signal_date": "2026-12-24",
+      "ticker": "XLV",
+      "side": "BUY",
+      "value": 1897.76,
+      "price": 663.0229
+    },
+    {
+      "fill_date": "2026-12-28",
+      "signal_date": "2026-12-24",
+      "ticker": "XLY",
+      "side": "BUY",
+      "value": 1897.76,
+      "price": 715.4673
     }
   ],
   "decisions": [
@@ -236,7 +282,38 @@
       "signal_date": "2026-12-18",
       "note": "RISK-OFF: SPY 727.39 <= 200d SMA 735.88 -> 100% cash",
       "ranking": []
+    },
+    {
+      "signal_date": "2026-12-24",
+      "note": "top 5: XLRE +11.8%, XLP +11.7%, XLU +10.6%, XLV +9.6%, XLY +8.4%",
+      "ranking": [
+        {
+          "ticker": "XLRE",
+          "score": 0.1176,
+          "weight": 0.2
+        },
+        {
+          "ticker": "XLP",
+          "score": 0.1166,
+          "weight": 0.2
+        },
+        {
+          "ticker": "XLU",
+          "score": 0.1059,
+          "weight": 0.2
+        },
+        {
+          "ticker": "XLV",
+          "score": 0.0964,
+          "weight": 0.2
+        },
+        {
+          "ticker": "XLY",
+          "score": 0.084,
+          "weight": 0.2
+        }
+      ]
     }
   ],
-  "equity_last": 9493.54
+  "equity_last": 9488.24
 }
