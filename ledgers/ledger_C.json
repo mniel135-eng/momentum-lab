@@ -2,9 +2,9 @@
   "strategy": "C. Aggressive momentum",
   "cash": -0.0,
   "holdings": {
-    "DBC": 3117.69,
-    "XLE": 3279.1,
-    "XLV": 3289.07
+    "DBC": 3087.71,
+    "XLE": 3321.73,
+    "XLV": 3295.6
   },
   "costs": 8.42,
   "trades": [
@@ -109,5 +109,5 @@
       ]
     }
   ],
-  "equity_last": 9685.86
+  "equity_last": 9705.04
 }
