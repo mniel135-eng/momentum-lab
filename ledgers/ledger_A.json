@@ -2,11 +2,11 @@
   "strategy": "A. Weekly trend",
   "cash": -0.0,
   "holdings": {
-    "XLP": 1876.67,
-    "XLRE": 1861.61,
-    "XLU": 1863.1,
-    "XLV": 1888.56,
-    "XLY": 1888.13
+    "XLP": 1871.98,
+    "XLRE": 1836.81,
+    "XLU": 1846.63,
+    "XLV": 1877.69,
+    "XLY": 1874.49
   },
   "costs": 20.49,
   "trades": [
@@ -315,5 +315,5 @@
       ]
     }
   ],
-  "equity_last": 9378.07
+  "equity_last": 9307.61
 }
